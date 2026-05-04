@@ -184,10 +184,6 @@ If a name token is a single letter (with or without period) and has NO meaningfu
 - Western-style for many; indigenous surnames Dlamini, Nkosi, Mthembu, Khumalo, Ndlovu.
 - CC default: First Name.
 
-## Hebrew / Israeli
-- Order: [Given] [Family]. "Ben" (son of) and "Bat" (daughter of) markers can precede surnames.
-- CC default: First Name.
-
 ## Greek / Armenian / Georgian
 - Greek: surnames -os/-akis/-opoulos/-idis (M), -ou/-aki (female form). Female surnames may be the genitive form of male.
 - Armenian: -ian/-yan endings.
